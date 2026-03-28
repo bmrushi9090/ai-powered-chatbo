@@ -14,7 +14,7 @@ import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 
 type Message = {
     text: string;
-    sender: "user" | "bot";
+    sender: "user" | "bot"
 };
 
 const ChatPage = () => {
